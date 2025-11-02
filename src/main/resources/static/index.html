@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<h2>Vehicle Service Management</h2>
+
+<div>
+    <h3>Find Vehicles by Year</h3>
+    <input type="number" id="yearInput" placeholder="Enter year">
+    <button onclick="getVehiclesByYear()">Search</button>
+    <pre id="vehiclesOutput"></pre>
+</div>
+
+<div>
+    <h3>Get Vehicle Type by Service ID</h3>
+    <input type="number" id="serviceIdInput" placeholder="Enter Service ID">
+    <button onclick="getVehicleType()">Get Type</button>
+    <pre id="vehicleTypeOutput"></pre>
+</div>
+
+<div>
+    <h3>Delete All Vehicles by Year</h3>
+    <input type="number" id="deleteYearInput" placeholder="Enter year">
+    <button onclick="deleteVehiclesByYear()">Delete</button>
+    <pre id="deleteOutput"></pre>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
